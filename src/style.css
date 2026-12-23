@@ -1,0 +1,126 @@
+.Two{
+    background-color: brown;
+    display: flex;
+    justify-content: center;
+    width: 150px;
+    height: 200px;
+    text-align: center;
+    align-items: center;
+    
+}
+.One {
+    background-color: blueviolet;
+    color: white;
+    width: 150px;
+    height: 200px;
+}
+.insdie{
+    background-color: yellow;
+    width: 100px;
+    height: 50px;
+    align-content: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.i1{
+    background-color: green;
+    width: 35px;
+    height: 20px;
+    color: white;
+    
+}
+
+.Three{
+    background-color: rgb(255, 10, 120);
+    border: 20px solid rgb(189, 198, 30);
+    width: 500px;
+    height: 150px;
+    color: white;
+    text-align: center;
+    align-content: center;
+   
+}
+.AK{
+    display:flex;
+    border: 5px solid ;
+}
+.Parent{
+    
+    display: flex;
+    justify-content: space-between;
+    height: 35px;
+    font-size:large;
+}
+.log{
+    background-color: white;
+    border: 5px solid;
+    padding: 5px;
+}
+.link{
+   
+    border: 5px solid;
+    display: flex;
+    gap: 30px;
+    padding: 5px;
+    
+}
+.logo{
+    border: 5px solid;
+    padding: 5px;
+}
+.img{
+    width: 1550px;
+    height: 650px;
+}
+.content{
+    position: relative;
+    bottom: 150px;
+    
+    text-align: center;
+}
+.btn{
+    height: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 100x;
+    border-radius: 20px;
+    background-color:rgb(250, 140, 7) ;
+    border-color: rgba(255, 123, 0, 0.985);
+}
+.img2{
+    position: relative;
+    bottom: 600px;
+    
+}
+.i{
+    width: 350px;
+    border-radius:220px ;
+}
+.Parent{
+    background-color: white;
+    width: 600px;
+    height: 700px;
+    box-shadow: 5px 1px 5px;
+    text-align: center;
+    align-items: center;
+    
+}
+.div1{
+    position: relative;
+    bottom: 300px;
+    text-align: center;
+    width: 300px;
+    height: 200px;
+    background-color: rgb(101, 101, 240);
+    color: white;
+    align-items: center;
+}
+.div2{
+    background-color: white;
+    
+}
+.div3{
+    
+    background-color: black;
+    
+}
